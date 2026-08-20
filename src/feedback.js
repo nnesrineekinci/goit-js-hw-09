@@ -18,11 +18,11 @@ const savedData = localStorage.getItem(STORAGE_KEY);
 if (savedData) {
   const parsedData = JSON.parse(savedData);
 
-  form.elements.email.value = parsedData.email || '';
-  form.elements.message.value = parsedData.message || '';
-
   formData.email = parsedData.email || '';
   formData.message = parsedData.message || '';
+
+  form.elements.email.value = formData.email;
+  form.elements.message.value = formData.message;
 }
 
 form.addEventListener('submit', event => {

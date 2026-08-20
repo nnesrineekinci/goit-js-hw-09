@@ -1,7 +1,27 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #ffffff;
+  background: #ffffff;
+}
+
+.home {
+  max-width: 800px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navigation a {
+  padding: 12px 20px;
+  color: #ffffff;
+  background: #000000;
+  text-decoration: none;
+  border-radius: 6px;
 }
 
 .gallery {
@@ -21,7 +41,6 @@ body {
 
 .gallery-link {
   display: block;
-  text-decoration: none;
 }
 
 .gallery-image {
@@ -36,6 +55,44 @@ body {
   transform: scale(1.03);
 }
 
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 400px;
+  max-width: calc(100% - 40px);
+  margin: 100px auto;
+  padding: 24px;
+  box-sizing: border-box;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.feedback-form button {
+  padding: 10px;
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: 4px;
+  background: #000000;
+  color: #ffffff;
+}
+
 @media screen and (max-width: 768px) {
   .gallery {
     grid-template-columns: repeat(2, 1fr);
@@ -47,5 +104,9 @@ body {
 @media screen and (max-width: 480px) {
   .gallery {
     grid-template-columns: 1fr;
+  }
+
+  .feedback-form {
+    margin: 40px auto;
   }
 }
