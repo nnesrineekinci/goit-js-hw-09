@@ -1,5 +1,7 @@
-import SimpleLightbox from 'simplelightbox';
+import SimpleLightboxModule from 'simplelightbox';
 import 'simplelightbox/dist/simple-lightbox.min.css';
+
+const SimpleLightbox = SimpleLightboxModule.default ?? SimpleLightboxModule;
 
 const images = [
   {
